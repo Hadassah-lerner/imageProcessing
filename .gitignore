@@ -1,2 +1,4 @@
 # Ignore Microsoft Word documents
 *.docx
+__pycache__/
+*.py[cod]
